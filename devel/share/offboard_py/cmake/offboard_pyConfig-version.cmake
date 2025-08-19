@@ -1,0 +1,1 @@
+/home/lunog/offboardcontrol/devel/.private/offboard_py/share/offboard_py/cmake/offboard_pyConfig-version.cmake

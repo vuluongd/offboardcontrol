@@ -1,0 +1,6 @@
+devel_space: /home/lunog/offboardcontrol/devel
+install: false
+install_space: /home/lunog/offboardcontrol/install
+profile: default
+source_space: /home/lunog/offboardcontrol/src
+workspace: /home/lunog/offboardcontrol

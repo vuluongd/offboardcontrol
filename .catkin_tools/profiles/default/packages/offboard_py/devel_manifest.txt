@@ -1,0 +1,5 @@
+offboard_py
+/home/lunog/offboardcontrol/devel/.private/offboard_py/cmake.lock /home/lunog/offboardcontrol/devel/./cmake.lock
+/home/lunog/offboardcontrol/devel/.private/offboard_py/share/offboard_py/cmake/offboard_pyConfig.cmake /home/lunog/offboardcontrol/devel/share/offboard_py/cmake/offboard_pyConfig.cmake
+/home/lunog/offboardcontrol/devel/.private/offboard_py/share/offboard_py/cmake/offboard_pyConfig-version.cmake /home/lunog/offboardcontrol/devel/share/offboard_py/cmake/offboard_pyConfig-version.cmake
+/home/lunog/offboardcontrol/devel/.private/offboard_py/lib/pkgconfig/offboard_py.pc /home/lunog/offboardcontrol/devel/lib/pkgconfig/offboard_py.pc
